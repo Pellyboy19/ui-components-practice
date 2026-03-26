@@ -1,0 +1,63 @@
+      a{
+        font-family: montserrat;
+        color: rgb(0, 113, 133);
+        font-size: 33px;
+      }
+
+      a:hover{
+        color: rgb(148, 82, 12);
+      }
+
+      .nike-shoe{
+        color: black;
+        font-weight: bold;
+        font-size: 50px;
+      }
+
+      .stock{
+        color: rgb(0, 118, 0);
+        font-size: 31px;
+        font-weight: bold;
+      }
+
+      .free-delivery{
+        font-size: 31px;
+      }
+
+      .Cart{
+        background-color: rgb(225, 216, 20);
+        border: none;
+        height: 50px;
+        width: 200px;
+        border-radius: 25px;
+        font-size: 25px;
+        cursor: pointer;
+        transition: background-color 0.15s;
+      }
+
+      .Cart:hover{
+        background-color: rgb(225, 193, 14);
+      }
+
+      .Cart:active{
+        opacity: 0.6;
+      }
+
+      .Buy-now{
+        background-color: rgb(225, 164, 28);
+        border: none;
+        height: 50px;
+        width: 200px;
+        border-radius: 25px;
+        font-size: 25px;
+        cursor: pointer;
+        transition: background-color 0.15s;
+      }
+
+      .Buy-now:hover{
+        background-color: rgb(225, 148, 14);
+      }
+
+      .Buy-now:active{
+        opacity: 0.6;
+      }

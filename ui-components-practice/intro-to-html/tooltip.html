@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Tooltip</title>
+       <style>
+        .profile-pic{
+          width: 100px;
+          height: 100px;
+          border-radius: 50px;
+          object-fit: cover;
+        }
+
+        .profile-container{
+          margin: 90px 90px;
+          position: relative;
+          display: flex;
+          width: 100px;
+          justify-content: center;
+          
+        }
+
+        .cat{
+          font-family: Arial, Helvetica, sans-serif;
+          position: absolute;
+          top: -20px;
+          background-color: rgb(158, 158, 158);
+          color: white;
+          padding: 4px;
+          font-size: 14px;
+          opacity: -1;
+          pointer-events: none;
+          transition: opacity 0.15s;
+        }
+
+        .profile-container:hover .cat{
+          opacity: 1;
+           
+        }
+
+
+       </style>
+    </head>
+    <body>
+      <div class="profile-container">
+        <img class="profile-pic" src="thumnails/thumbnail cat1.webp" alt="">
+        <div class="cat">baby cat</div>
+      </div>
+
+    </body>
+</html>

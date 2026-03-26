@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>7a.com</title>
+    <style>
+      .cat{
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        object-position: 30% ;
+        border-radius: 100px;
+      }
+
+      .text{
+        font-size: 20px;
+        width: 400px;
+        padding: 15px;
+        border-radius: 50px;
+        border:none ;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);        
+      }
+
+      .text::placeholder{
+        color: #d2c80d;
+        font-style: italic;
+      }
+
+      .linkedin-login{
+        font-size: 18px;
+        color: #8a8989;
+        margin-top: 20px;
+        font-family: arial;
+      }
+
+      .email{
+        margin-bottom: 5px;
+        font-size: 14px;
+      }
+
+      .box-tex{
+        margin-top: 0;
+        margin-bottom: 16px;
+        width: 340px;
+        height: 30px;
+        border: solid 2px #8a8989;
+        border-radius: 5px;
+      }
+      .login-description{
+        font-size: 14px;
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+
+      .agree{
+        background-color: #0a66c2;
+        color: white;
+        border: none;
+        padding: 15px 20px;
+        border-radius: 50px;
+        cursor: pointer;
+        width: 340px;
+        font-size: 18px;
+      }
+
+      .tweet-box{
+        margin-top: 20px;
+        font-size: 18px;
+        width: 250px;
+        padding: 20px;  
+        padding-left: 70px;
+        padding-right: 100px;
+        border: none;
+      }
+
+      .twitter-login {
+        position: relative;
+        margin-top: 30px;
+        vertical-align: middle;
+      }
+
+      .twitter-login .cat {
+        position: absolute;
+        left: 7px;
+        top: 27px;
+      } 
+
+      .twitter-login .tweet {
+        position: absolute;
+        left: 340px;
+        bottom: 15px;
+        background-color: #1da1f2;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-weight: bold;
+        border-radius: 50px;
+        cursor: pointer;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <img class="cat" src="cat thumnail/download.webp">
+
+    <input class="text" type="text" 
+    placeholder="Search google or type a URL">
+
+    <div class="linkedin-login">
+      <p class="email">Email</p> <div><input class="box-tex" 
+        type="text"></div>
+      <p class="login-description">By clicking Agree
+         & Join, you agree to 
+        the privacy policy.</p>
+    </div>
+    <button class="agree">
+      Agree & Join
+    </button>
+
+    <div class="twitter-login">
+      <img class="cat" src="cat thumnail/download.webp">
+      <input class="tweet-box" type="text" placeholder=
+      "What's happening?">
+      <button class="tweet">
+        Tweet
+      </button>
+    </div>
+  </body>
+</html>   

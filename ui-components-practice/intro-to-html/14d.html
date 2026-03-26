@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>14d</title>
+    <style>
+      p{
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .modal-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: solid;
+        width: 320px;
+        height: 100px;
+        background-color: white;
+        padding: 18px;
+        position: fixed;
+        
+      }
+
+      .overlay{
+        position: fixed;
+        display: flex;
+        justify-content: center;
+      
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        align-items: center;
+      
+      }
+
+    </style>
+  </head>
+  <body style="
+  margin: 0;
+  ">
+ 
+
+   <div style="
+    background-color: green;
+    position: fixed;
+    color: white;
+    
+    
+
+    top: 0;
+    bottom: 0;
+    right: 0px;
+    width: 90px;
+    ">
+      right sidebar
+    </div>
+
+    <div class="overlay">
+   <div class="modal-container">
+    <p>Modal Title</p>
+    <p>This is a modal</p>
+    <button style="width: 50px;" >Close</button>
+   </div>
+  </div>
+
+    
+
+   
+  </body>
+</html>

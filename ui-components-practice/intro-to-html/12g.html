@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .profile-pic, .profile-pic2{
+        border-radius: 100%;
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+      }
+
+      .profile-pic2{
+        object-position: 5%;
+      }
+
+      .profile-descript{
+        flex: 1;
+        margin-left: 15px;
+        line-height: 26px;
+      }
+
+      .button{
+        background-color: rgb(66, 149, 250);
+        border: none;
+        padding: 11px 18px;
+        color: aliceblue;
+        font-size: 19px;
+        border-radius: 5px;
+       
+      }
+      
+      .grid-profile{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .grid-container{
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr;
+        row-gap: 18px;
+        margin-left: 5px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+
+
+      <div class="grid-profile">
+        <div>
+          <img class="profile-pic" src="thumnails/thumbnail cat1.webp" alt="">
+        </div>
+        <div class="profile-descript">
+          <p><strong>Oliver</strong></p>
+          <div style="color: gray;"><p>the cat <p>popular</p></p></div>
+        </div>
+        <div>
+          <button class="button">Follow</button>
+        </div>
+      </div>
+
+      <div class="grid-profile">
+        <div>
+          <img class="profile-pic2" src="thumnails/thumbnail cat2.webp" alt="">
+        </div>
+        <div class="profile-descript">
+          <p><strong>Mimi</strong></p>
+          <div style="color: gray;"><p>Sleepy Cat <p>popular</p></p></div>
+        </div>
+        <div>
+          <button class="button">Follow</button>
+        </div>
+      </div>
+
+      <div class="grid-profile">
+        <div>
+          <img class="profile-pic" src="thumnails/thumbnail cat3.jpg" alt="">
+        </div>
+        <div class="profile-descript">
+          <p><strong>Rex</strong></p>
+          <div style="color: gray;"><p>Happy Buildog <p>popular</p></p></div>
+        </div>
+        <div>
+          <button class="button">Follow</button>
+        </div>
+      </div>
+      
+
+
+
+    </div>
+  </body>
+</html>
